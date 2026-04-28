@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects — VAN HAGEN</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="vanhagen.css">
+</head>
+<body>
+
+<nav id="nav">
+  <a href="index.html" class="nav-logo">Van<span>Hagen</span></a>
+  <ul class="nav-links">
+    <li><a href="services.html">Services</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="process.html">Process</a></li>
+    <li><a href="reviews.html">Reviews</a></li>
+    <li><a href="index.html#contact" class="nav-cta">Contact us</a></li>
+  </ul>
+</nav>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="page-hero-grid"></div>
+  <div class="page-hero-inner">
+    <div class="page-hero-eyebrow">Our Work</div>
+    <h1 class="page-hero-title">Selected<br><em>Projects</em></h1>
+    <p class="page-hero-desc">Over two decades, we've built hundreds of stands and spaces across the globe — for aviation pioneers, pharma leaders, furniture innovators, and industrial heavyweights.</p>
+  </div>
+</div>
+
+<!-- PROJECTS GRID -->
+<section style="background:var(--black);padding:6rem 4rem 8rem;">
+
+  <div class="projects-filter reveal" id="filterBar">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="aviation">Aviation</button>
+    <button class="filter-btn" data-filter="pharma">Pharma</button>
+    <button class="filter-btn" data-filter="industrial">Industrial</button>
+    <button class="filter-btn" data-filter="furniture">Furniture</button>
+  </div>
+
+  <div class="projects-full-grid reveal" id="projectsGrid">
+
+    <div class="project-card" data-cat="aviation">
+      <div class="project-bg p1"><div style="position:absolute;inset:0;background-image:repeating-linear-gradient(45deg,rgba(196,18,48,0.04) 0,rgba(196,18,48,0.04) 1px,transparent 1px,transparent 12px)"></div></div>
+      <div class="project-overlay">
+        <div class="project-tag">EBACE · Geneva · 2016</div>
+        <div class="project-name">Embraer Executive Jets</div>
+        <div class="project-meta">680 m² · Aviation</div>
+      </div>
+    </div>
+
+    <div class="project-card" data-cat="pharma">
+      <div class="project-bg p3"><div style="position:absolute;inset:0;background-image:repeating-linear-gradient(0deg,rgba(100,80,200,0.04) 0,rgba(100,80,200,0.04) 1px,transparent 1px,transparent 10px)"></div></div>
+      <div class="project-overlay">
+        <div class="project-tag">ECTRIMS · Barcelona · 2015</div>
+        <div class="project-name">Daiichi Sankyo</div>
+        <div class="project-meta">120 m² · Pharma Congress</div>
+      </div>
+    </div>
+
+    <div class="project-card" data-cat="furniture">
+      <div class="project-bg p2"><div style="position:absolute;inset:0;background-image:repeating-linear-gradient(135deg,rgba(184,146,42,0.05) 0,rgba(184,146,42,0.05) 1px,transparent 1px,transparent 10px)"></div></div>
+      <div class="project-overlay">
+        <div class="project-tag">ORGATEC · Cologne · 2016</div>
+        <div class="project-name">Nowy Styl Group</div>
+        <div class="project-meta">320 m² · Office Furniture</div>
+      </div>
+    </div>
+
+    <div class="project-card" data-cat="aviation">
+      <div class="project-bg" style="background:linear-gradient(135deg,#0d1420 0%,#162040 50%,#0a1018 100%)"><div style="position:absolute;inset:0;background-image:repeating-linear-gradient(60deg,rgba(50,100,200,0.04) 0,rgba(50,100,200,0.04) 1px,transparent 1px,transparent 10px)"></div></div>
+      <div class="project-overlay">
+        <div class="project-tag">NBAA · Las Vegas · 2015</div>
+        <div class="project-name">Jetex Flight Support</div>
+        <div class="project-meta">200 m² · Aviation Services</div>
+      </div>
+    </div>
+
+    <div class="project-card" data-cat="industrial">
+      <div class="project-bg" style="background:linear-gradient(135deg,#0d150d 0%,#152015 50%,#0a100a 100%)"><div style="position:absolute;inset:0;background-image:repeating-linear-gradient(90deg,rgba(80,160,80,0.04) 0,rgba(80,160,80,0.04) 1px,transparent 1px,transparent 12px)"></div></div>
+      <div class="project-overlay">
+        <div class="project-tag">GIFA · Düsseldorf · 2015</div>
+        <div class="project-name">Real Alloy</div>
+        <div class="project-meta">180 m² · Industrial</div>
+      </div>
+    </div>
+
+    <div class="project-card" data-cat="industrial">
+      <div class="project-bg" style="background:linear-gradient(135deg,#150d0d 0%,#201515 50%,#100a0a 100%)"><div style="position:absolute;inset:0;background-image:repeating-linear-gradient(30deg,rgba(180,80,50,0.04) 0,rgba(180,80,50,0.04) 1px,transparent 1px,transparent 10px)"></div></div>
+      <div class="project-overlay">
+        <div class="project-tag">ALUMINIUM · Düsseldorf · 2016</div>
+        <div class="project-name">Aleris International</div>
+        <div class="project-meta">240 m² · Aluminium Industry</div>
+      </div>
+    </div>
+
+    <div class="project-card" data-cat="pharma">
+      <div class="project-bg" style="background:linear-gradient(135deg,#0d1318 0%,#152030 50%,#0a0e18 100%)"><div style="position:absolute;inset:0;background-image:repeating-linear-gradient(45deg,rgba(60,120,200,0.04) 0,rgba(60,120,200,0.04) 1px,transparent 1px,transparent 12px)"></div></div>
+      <div class="project-overlay">
+        <div class="project-tag">DGK · Mannheim · 2015</div>
+        <div class="project-name">Merck KGaA</div>
+        <div class="project-meta">96 m² · Pharma Congress</div>
+      </div>
+    </div>
+
+    <div class="project-card" data-cat="aviation">
+      <div class="project-bg" style="background:linear-gradient(135deg,#181218 0%,#281830 50%,#100810 100%)"><div style="position:absolute;inset:0;background-image:repeating-linear-gradient(0deg,rgba(140,60,200,0.04) 0,rgba(140,60,200,0.04) 1px,transparent 1px,transparent 10px)"></div></div>
+      <div class="project-overlay">
+        <div class="project-tag">EBACE · Geneva · 2015</div>
+        <div class="project-name">SKY Prime Aviation</div>
+        <div class="project-meta">160 m² · Private Aviation</div>
+      </div>
+    </div>
+
+    <div class="project-card" data-cat="industrial">
+      <div class="project-bg" style="background:linear-gradient(135deg,#151310 0%,#252015 50%,#100e08 100%)"><div style="position:absolute;inset:0;background-image:repeating-linear-gradient(135deg,rgba(180,140,50,0.04) 0,rgba(180,140,50,0.04) 1px,transparent 1px,transparent 12px)"></div></div>
+      <div class="project-overlay">
+        <div class="project-tag">HANNOVER MESSE · 2016</div>
+        <div class="project-name">Voith Group</div>
+        <div class="project-meta">280 m² · Engineering</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta">
+  <div class="cta-inner reveal">
+    <h2 class="cta-title">Your project could be next.</h2>
+    <p class="cta-sub">We'd love to hear about your exhibition goals. Get in touch and let's make it happen.</p>
+    <a href="index.html#contact" class="btn-white">Start a Conversation <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">Van<span>Hagen</span></div>
+  <div class="footer-copy">© 2025 Van Hagen Sp. z o.o. Sp.k.</div>
+  <div class="footer-links"><a href="#">Privacy Policy</a><a href="#">LinkedIn</a><a href="mailto:office@vanhagen.pl">Email</a></div>
+</footer>
+
+<script src="vanhagen.js"></script>
+<script>
+  /* Filter logic */
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const cat = btn.dataset.filter;
+      document.querySelectorAll('.project-card').forEach(card => {
+        const show = cat === 'all' || card.dataset.cat === cat;
+        card.style.display = show ? '' : 'none';
+      });
+    });
+  });
+</script>
+</body>
+</html>
